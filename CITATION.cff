@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: HomeSwitches OpenWrt Device Dataset
+message: "If you use this dataset, please cite it, credit the OpenWrt Table of Hardware, and link to homeswitches.com."
+type: dataset
+authors:
+  - name: HomeSwitches
+url: "https://www.homeswitches.com/data/"
+repository-code: "https://github.com/deeddy/openwrt-device-data"
+license: CC-BY-SA-4.0
+version: "1.0.0"
+date-released: "2026-12-07"
+keywords:
+  - OpenWrt
+  - router
+  - access point
+  - Table of Hardware
+  - Wi-Fi
+  - homelab
+references:
+  - type: database
+    title: OpenWrt Table of Hardware
+    url: "https://openwrt.org/toh/start"
+    license: CC-BY-SA-4.0
+    authors:
+      - name: OpenWrt contributors

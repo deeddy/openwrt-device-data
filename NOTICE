@@ -1,0 +1,17 @@
+NOTICE - sources
+
+1. OpenWrt Table of Hardware
+   https://openwrt.org/toh/start
+   Licensed under Creative Commons Attribution-ShareAlike 4.0 International
+   (CC BY-SA 4.0). The device data in this dataset is derived from it.
+
+2. The compiled dataset
+   (c) homeswitches.com - https://www.homeswitches.com
+   Licensed under CC BY-SA 4.0 (see LICENSE). Filtered to devices still on sale
+   that run a current OpenWrt release; Wi-Fi generation and port summaries are
+   derived fields.
+
+3. Trademarks
+   OpenWrt and the product and brand names are trademarks of their
+   respective owners. None of them
+   endorse this project.

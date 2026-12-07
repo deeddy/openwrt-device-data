@@ -1,0 +1,129 @@
+{
+  "name": "openwrt-device-data",
+  "title": "HomeSwitches OpenWrt Device Dataset",
+  "description": "Open dataset of OpenWrt-supported devices still on sale, based on the OpenWrt Table of Hardware. CC BY-SA 4.0.",
+  "homepage": "https://www.homeswitches.com/data/",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenWrt Table of Hardware",
+      "path": "https://openwrt.org/toh/start"
+    }
+  ],
+  "keywords": [
+    "openwrt",
+    "router",
+    "access point",
+    "table of hardware",
+    "wifi",
+    "homelab"
+  ],
+  "resources": [
+    {
+      "name": "openwrt-devices",
+      "title": "OpenWrt devices (full dataset)",
+      "path": "https://www.homeswitches.com/data/openwrt-devices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Display name (brand + model)"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "type": "string"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Hardware version or revision"
+          },
+          {
+            "name": "device_type",
+            "type": "string"
+          },
+          {
+            "name": "openwrt_release",
+            "type": "string",
+            "description": "Current supporting OpenWrt release"
+          },
+          {
+            "name": "openwrt_target",
+            "type": "string",
+            "description": "target/subtarget"
+          },
+          {
+            "name": "soc",
+            "type": "string",
+            "description": "System on chip"
+          },
+          {
+            "name": "cpu_cores",
+            "type": "integer"
+          },
+          {
+            "name": "cpu_mhz",
+            "type": "integer"
+          },
+          {
+            "name": "flash_mb",
+            "type": "integer"
+          },
+          {
+            "name": "ram_mb",
+            "type": "integer"
+          },
+          {
+            "name": "ethernet",
+            "type": "string",
+            "description": "Wired ports summary"
+          },
+          {
+            "name": "wifi",
+            "type": "string",
+            "description": "Wi-Fi generation"
+          },
+          {
+            "name": "wlan_hardware",
+            "type": "string",
+            "description": "Wireless chips"
+          },
+          {
+            "name": "usb",
+            "type": "integer",
+            "description": "1 = has USB"
+          },
+          {
+            "name": "available_year",
+            "type": "integer"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Device page on homeswitches.com"
+          }
+        ]
+      }
+    },
+    {
+      "name": "openwrt-devices-json",
+      "title": "Full dataset (JSON, with license metadata)",
+      "path": "https://www.homeswitches.com/data/openwrt-devices.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

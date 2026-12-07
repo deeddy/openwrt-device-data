@@ -1,0 +1,38 @@
+{
+  "title": "OpenWrt Device Dataset: routers, access points and switches supported by OpenWrt",
+  "upload_type": "dataset",
+  "description": "<p>Open dataset of 315 OpenWrt-supported devices still on sale (routers, access points, switches, travel routers, range extenders and single-board computers): hardware version, device type, current OpenWrt release and target, SoC, CPU, flash, RAM, Ethernet ports, Wi-Fi generation, WLAN hardware, USB and year available. CSV and JSON.</p><p>Based on the <a href=\"https://openwrt.org/toh/start\">OpenWrt Table of Hardware</a> (CC BY-SA 4.0). Maintained at <a href=\"https://www.homeswitches.com/data/\">homeswitches.com/data/</a>. Prices are not included.</p>",
+  "creators": [
+    {
+      "name": "HomeSwitches"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "OpenWrt",
+    "router",
+    "access point",
+    "Table of Hardware",
+    "Wi-Fi",
+    "homelab",
+    "dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.homeswitches.com/data/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/deeddy/openwrt-device-data",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://openwrt.org/toh/start",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
