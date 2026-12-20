@@ -1,6 +1,8 @@
 # OpenWrt device dataset
 
-**Cite:** HomeSwitches (2026), *OpenWrt Device Dataset*. https://www.homeswitches.com/data/
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25453589-blue)](https://doi.org/10.5281/zenodo.25453589)
+
+**Cite:** HomeSwitches (2026), *OpenWrt Device Dataset*, Zenodo. doi:[10.5281/zenodo.25453589](https://doi.org/10.5281/zenodo.25453589). Maintained at https://www.homeswitches.com/data/
 
 An open dataset of 315 OpenWrt-supported devices that are still on sale: routers, access points, switches, travel routers, range extenders and single-board computers. For each device: hardware version, device type, current OpenWrt release and target, SoC, CPU cores and clock, flash, RAM, Ethernet ports, Wi-Fi generation, WLAN hardware, USB and the year it became available.
 
